@@ -1,3 +1,4 @@
 # Activity Log (RESUME)
 
 - `2025-07-29 18:22:02 +0530` — check bullet alignment
+- `2025-07-29 18:35:47 +0530` — improve error messages
