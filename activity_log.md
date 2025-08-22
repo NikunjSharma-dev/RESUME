@@ -5,3 +5,4 @@
 - `2025-08-02 15:51:02 +0530` — check bullet alignment
 - `2025-08-02 16:29:10 +0530` — reorganize module structure
 - `2025-08-21 12:35:36 +0530` — check bullet alignment
+- `2025-08-22 13:07:35 +0530` — refactor helper logic
