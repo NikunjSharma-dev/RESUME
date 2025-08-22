@@ -7,3 +7,4 @@
 - `2025-08-21 12:35:36 +0530` — check bullet alignment
 - `2025-08-22 13:07:35 +0530` — refactor helper logic
 - `2025-08-22 16:38:41 +0530` — improve error messages
+- `2025-08-22 17:39:30 +0530` — update notes
