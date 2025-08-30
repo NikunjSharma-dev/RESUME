@@ -14,3 +14,4 @@
 - `2025-08-30 14:12:46 +0530` — clean up formatting
 - `2025-08-30 15:59:50 +0530` — check bullet alignment
 - `2025-08-30 20:39:53 +0530` — simplify config handling
+- `2025-08-30 22:06:01 +0530` — tighten project impact phrasing
