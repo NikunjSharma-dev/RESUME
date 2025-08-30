@@ -11,3 +11,4 @@
 - `2025-08-24 15:37:32 +0530` — check bullet alignment
 - `2025-08-24 15:55:59 +0530` — misc updates
 - `2025-08-24 16:11:00 +0530` — update notes
+- `2025-08-30 14:12:46 +0530` — clean up formatting
