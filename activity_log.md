@@ -15,3 +15,4 @@
 - `2025-08-30 15:59:50 +0530` — check bullet alignment
 - `2025-08-30 20:39:53 +0530` — simplify config handling
 - `2025-08-30 22:06:01 +0530` — tighten project impact phrasing
+- `2025-09-08 20:16:54 +0530` — fix edge case
