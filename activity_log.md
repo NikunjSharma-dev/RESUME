@@ -19,3 +19,4 @@
 - `2025-09-08 20:56:46 +0530` — update notes
 - `2025-09-08 21:59:06 +0530` — minor cleanup
 - `2026-03-24 20:04:36 +0530` — fix off-by-one bug
+- `2026-03-28 10:07:03 +0530` — update metrics and layout notes
