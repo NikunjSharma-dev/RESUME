@@ -23,3 +23,4 @@
 - `2026-03-28 10:53:47 +0530` — check bullet alignment
 - `2026-04-01 14:59:47 +0530` — polish documentation notes
 - `2026-04-01 15:12:51 +0530` — update metrics and layout notes
+- `2026-04-01 15:52:12 +0530` — simplify config handling
