@@ -21,3 +21,4 @@
 - `2026-03-24 20:04:36 +0530` — fix off-by-one bug
 - `2026-03-28 10:07:03 +0530` — update metrics and layout notes
 - `2026-03-28 10:53:47 +0530` — check bullet alignment
+- `2026-04-01 14:59:47 +0530` — polish documentation notes
