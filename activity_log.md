@@ -26,3 +26,4 @@
 - `2026-04-01 15:52:12 +0530` — simplify config handling
 - `2026-04-01 16:52:33 +0530` — update notes
 - `2026-04-01 18:01:39 +0530` — update metrics and layout notes
+- `2026-04-02 16:29:27 +0530` — simplify config handling
