@@ -29,3 +29,4 @@
 - `2026-04-02 16:29:27 +0530` — simplify config handling
 - `2026-04-02 16:43:06 +0530` — tighten project impact phrasing
 - `2026-04-02 17:01:26 +0530` — clean up formatting
+- `2026-04-05 17:50:27 +0530` — update todo checklist
