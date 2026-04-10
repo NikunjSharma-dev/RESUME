@@ -36,3 +36,4 @@
 - `2026-04-08 16:52:50 +0530` — polish documentation notes
 - `2026-04-10 13:39:57 +0530` — simplify config handling
 - `2026-04-10 18:57:56 +0530` — tighten validation checks
+- `2026-04-10 20:21:39 +0530` — update notes
