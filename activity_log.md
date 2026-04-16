@@ -37,3 +37,4 @@
 - `2026-04-10 13:39:57 +0530` — simplify config handling
 - `2026-04-10 18:57:56 +0530` — tighten validation checks
 - `2026-04-10 20:21:39 +0530` — update notes
+- `2026-04-16 12:38:17 +0530` — refactor helper logic
