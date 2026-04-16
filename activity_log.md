@@ -41,3 +41,4 @@
 - `2026-04-16 13:26:24 +0530` — fix off-by-one bug
 - `2026-04-16 14:50:25 +0530` — fix edge case
 - `2026-04-16 15:06:01 +0530` — check bullet alignment
+- `2026-04-16 15:43:42 +0530` — refactor helper logic
