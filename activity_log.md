@@ -44,3 +44,4 @@
 - `2026-04-16 15:43:42 +0530` — refactor helper logic
 - `2026-04-16 16:13:26 +0530` — fix edge case
 - `2026-09-26 11:09:58 +0530` — check bullet alignment
+- `2026-09-28 15:02:47 +0530` — update metrics and layout notes
