@@ -55,3 +55,4 @@
 - `2026-10-30 13:49:12 +0530` — misc updates
 - `2026-10-30 14:24:50 +0530` — add benchmark notes
 - `2026-10-30 15:39:23 +0530` — fix off-by-one bug
+- `2026-10-30 16:54:23 +0530` — simplify config handling
