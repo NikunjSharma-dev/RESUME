@@ -60,3 +60,4 @@
 - `2026-10-30 17:47:38 +0530` — check bullet alignment
 - `2026-10-30 19:06:22 +0530` — update todo checklist
 - `2026-10-30 19:41:30 +0530` — check bullet alignment
+- `2026-10-30 19:59:00 +0530` — update metrics and layout notes
