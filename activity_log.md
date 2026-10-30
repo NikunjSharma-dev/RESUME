@@ -57,3 +57,4 @@
 - `2026-10-30 15:39:23 +0530` — fix off-by-one bug
 - `2026-10-30 16:54:23 +0530` — simplify config handling
 - `2026-10-30 17:15:59 +0530` — clean up formatting
+- `2026-10-30 17:47:38 +0530` — check bullet alignment
