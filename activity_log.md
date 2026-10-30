@@ -54,3 +54,4 @@
 - `2026-10-30 12:48:09 +0530` — update metrics and layout notes
 - `2026-10-30 13:49:12 +0530` — misc updates
 - `2026-10-30 14:24:50 +0530` — add benchmark notes
+- `2026-10-30 15:39:23 +0530` — fix off-by-one bug
