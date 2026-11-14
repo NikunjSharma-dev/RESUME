@@ -64,3 +64,4 @@
 - `2026-11-14 11:46:46 +0530` — tighten project impact phrasing
 - `2026-11-14 13:10:44 +0530` — improve error messages
 - `2026-11-14 14:04:05 +0530` — reorganize module structure
+- `2026-11-14 15:12:10 +0530` — improve error messages
